@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+openai
+faiss-cpu
+python-dotenv
+serpapi
+tiktoken
+httpx
+aiohttp
